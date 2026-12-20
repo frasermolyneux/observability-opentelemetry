@@ -13,7 +13,7 @@
 
 ## Overview
 
-This repository contains the MX OpenTelemetry observability libraries for .NET 9 and .NET 10. It publishes three NuGet packages: a hosting-agnostic core package plus host-specific adapters for ASP.NET Core and Worker Service or Azure Functions isolated workloads. The libraries provide configurable telemetry filtering, structured audit logging, and scheduled job telemetry patterns over OpenTelemetry with Azure Monitor exporter integration. Unit tests validate filtering, auditing, and job telemetry behavior across the shared core package.
+This repository contains the MX OpenTelemetry observability libraries for .NET 10 and .NET 11. It publishes three NuGet packages: a hosting-agnostic core package plus host-specific adapters for ASP.NET Core and Worker Service or Azure Functions isolated workloads. The libraries provide configurable telemetry filtering, structured audit logging, and scheduled job telemetry patterns over OpenTelemetry with Azure Monitor exporter integration. Unit tests validate filtering, auditing, and job telemetry behavior across the shared core package.
 
 ## NuGet Packages
 
