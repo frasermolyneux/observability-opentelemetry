@@ -2,6 +2,8 @@
 
 Multi-target .NET observability libraries built on OpenTelemetry with Azure Monitor export. The repository publishes a hosting-agnostic core package and ASP.NET Core and Worker Service adapters.
 
+Follow the shared [delivery workflow](https://github.com/frasermolyneux/.github/blob/main/docs/delivery-workflow.md).
+
 ## Locations
 
 - Solution: `src/MX.Observability.OpenTelemetry.slnx`
